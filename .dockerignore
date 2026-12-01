@@ -1,0 +1,17 @@
+
+# Build output
+target/
+
+# Git files
+.git/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Environment files and secrets
+.env
+.env.*
