@@ -1,10 +1,10 @@
-  spring:
-    application:
-      name: api
-    datasource:
-      url: jdbc:postgresql://localhost:15432/switchly
-      username: switchly
-      password: switchly
-    jpa:
-      hibernate:
-        ddl-auto: validate
+spring:
+  application:
+    name: api
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:15433/switchly
+    username: switchly
+    password: switchly
+  jpa:
+    hibernate:
+      ddl-auto: validate

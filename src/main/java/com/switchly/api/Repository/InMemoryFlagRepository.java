@@ -1,10 +1,12 @@
 package com.switchly.api.Repository;
 
 import com.switchly.api.model.Flag;
+import org.springframework.stereotype.Repository;
 
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
+@Repository
 public class InMemoryFlagRepository implements FlagRepository {
 
     private final Map<UUID, Flag> store = new ConcurrentHashMap<>();
